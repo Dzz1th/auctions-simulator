@@ -1,0 +1,22 @@
+[project]
+name = "auction-ladder-optimizer"
+version = "0.1.0"
+description = "Treasury Auction Ladder Optimizer — Sharpe-Maximizing Competitive Bidding Strategy"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic>=2.0",
+    "numpy",
+    "scipy",
+    "cvxpy",
+    "ecos",
+    "scs",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["auction_optimizer"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
